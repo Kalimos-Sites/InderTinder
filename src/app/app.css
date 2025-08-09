@@ -1,0 +1,96 @@
+body {
+  background-color: lightgreen;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 1rem;
+}
+.main-header {
+  font-family: "Brush Script MT", cursive;
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 0.2rem;
+}
+.sub-header {
+  font-family: "Brush Script MT", cursive;
+  font-size: 2rem;
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 2rem;
+}
+form {
+  max-width: 600px;
+  margin: 0 auto 3rem;
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+fieldset {
+  border: 1px solid #ccc;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  border-radius: 6px;
+}
+legend {
+  font-weight: bold;
+  padding: 0 0.5rem;
+}
+.checkbox-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.checkbox-list label {
+  white-space: nowrap;
+  cursor: pointer;
+  user-select: none;
+}
+select {
+  font-size: 1rem;
+  padding: 0.3rem;
+  border-radius: 4px;
+  border: 1px solid #888;
+  width: 200px;
+}
+/* Ergebnis Karten */
+.results {
+  max-width: 700px;
+  margin: 0 auto;
+}
+.profile {
+  background: white;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+}
+.profile-header img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 2px solid #4CAF50;
+}
+.profile-header h3 {
+  margin: 0;
+  font-size: 1.5rem;
+  flex-grow: 1;
+}
+.profile-details {
+  padding: 0 1rem 1rem 1rem;
+  display: none;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+.profile.expanded .profile-details {
+  display: block;
+}
